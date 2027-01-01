@@ -1,6 +1,11 @@
 {
-  "preset": "laravel",
-  "exclude": [
-    "fixtures/no-livewire/vendor"
-  ]
+    "preset": "laravel",
+    "rules": {
+        "class_attributes_separation": {
+            "elements": {
+                "method": "one",
+                "trait_import": "none"
+            }
+        }
+    }
 }
